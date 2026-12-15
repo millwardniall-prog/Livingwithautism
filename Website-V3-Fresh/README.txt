@@ -1,1 +1,0 @@
-V3: 19 supplied photographs and map embed. Verify model labels and obtain permission before publishing photos. Image 18 has visible Andrew Pollard watermark. Map sharing must be public; KML contains only a network link. Extract and upload all files to existing repository. Contact/newsletter remain local placeholders.
