@@ -1,0 +1,1 @@
+Extract all files. Open index.html to preview. Upload all files and the images folder to the root of your existing GitHub repository, replacing index.html. Commit changes. Original SVG illustrations are included; real photographs and public map embed are pending. Contact form is local only; newsletter is not connected.
