@@ -1,1 +1,0 @@
-Extract this ZIP. Upload the CONTENTS, not the enclosing folder, to the root of your GitHub repository. Keep images/ intact. GitHub Settings > Pages > Deploy from a branch > main > /(root). Wait for deployment. Confirm permission for third-party images before publishing.
