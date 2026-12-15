@@ -1,0 +1,1 @@
+Extract this ZIP. Upload the CONTENTS (index.html, all other HTML files, style.css, favicon.svg and images folder) to the root of your GitHub repository, not an enclosing folder. Commit changes. Preview locally by opening index.html. Confirm image permissions before publishing. Two GitHub screenshots excluded. Model labels are provisional.
